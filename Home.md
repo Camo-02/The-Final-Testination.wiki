@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <img src="./frontend/static/logo.svg" alt="The Final Testination" width="400" height="200">
+  alt="The Final Testination" width="400" height="200">
 </h1>
 
 <h4 align="center">"The Final Testination" is an open-source gamified web application created by <a href="https://www.unige.it">Unige</a> students.</h4>

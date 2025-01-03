@@ -18,10 +18,6 @@
 
 ---
 
-![Video Not Supported](./frontend/static/The-Final-Testination-Video.gif)
-
----
-
 ## Key Features
 
 - **Login with Google**: Easily sign in using your Google account.

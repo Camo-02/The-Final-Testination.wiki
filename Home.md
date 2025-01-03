@@ -128,11 +128,11 @@ For further setup, visit the [Google Cloud Console](https://console.cloud.google
 ### 3. Set Credentials in the frontend
 Now you need to go to frontend/src/routes/login/+page.svelte and replace "Insert_Your_Client_ID" with the client id you obtained from the Google Console.
 
-## :email: Emailware 
+## Emailware 
 
-## :crown: Credits
+## Credits
 
-## :mortar_board: License
+## License
 
 MIT
 

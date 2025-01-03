@@ -43,13 +43,7 @@ cd The-Final-Testination
 # Install sveltejs/kit before running the front end
 npm i @sveltejs/kit
 
-
-
------------------------------------------------------------------------------------------------------------------------------------------
-
-
-
-## :runner: Run locally
+## Run locally
 A `.env` file is required in the root directory of the project. A `.env.sample` is available in the same directory with some sensible default values.
 
 ```sh
@@ -63,7 +57,7 @@ cd backend && ../scripts/addenv go run main.go # Backend
 cd frontend && ../scripts/addenv npm run dev # Frontend
 ```
 
-### :hand: Stop the compose
+### Stop the compose
 
 This command will stop the database
 
@@ -71,7 +65,7 @@ This command will stop the database
 docker compose -f development.yml down
 ```
 
-## :cop: Tests locally
+## Tests locally
 
 The following commands assume you are currently in the root of the project:
 
@@ -109,9 +103,9 @@ To run queries as strings against the local db, run:
 ```sh
 psql -U postgres -p 5432 -h 127.0.0.1 -d final_testination -c "[query]"
 ```
-## :arrow_down: Download
+## Download
 
-## :lock: Google authentication
+## Google authentication
 To integrate Google authentication into your application, follow these steps:
 
 ### 1. Create OAuth Consent Screen

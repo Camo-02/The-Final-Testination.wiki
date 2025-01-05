@@ -23,3 +23,10 @@ cd backend && ../scripts/addenv go run main.go # Backend
 #### ...and then this in the third and last terminal
 cd frontend && ../scripts/addenv npm run dev # Frontend
 ```
+### Stop the compose
+
+This command will stop the database
+
+```sh
+docker compose -f development.yml down
+```

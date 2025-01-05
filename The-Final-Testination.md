@@ -1,5 +1,3 @@
-# The Final Testination
-
 "The Final Testination" is an open-source gamified web application created by [Unige](https://www.unige.it) students.
 ---
 ## Key Features
